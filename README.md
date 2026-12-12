@@ -76,7 +76,7 @@ requirements.txt
    ```
    Edit `.env` and set:
    - `DISCORD_TOKEN`: your userbot token
-   - `ALLOWED_USER_ID` *(optional)*: your main Discord user ID so you can trigger `!watch` from your main account instead of the userbot account
+   - `ALLOWED_USER_ID` *(optional, use at your own risk)*: your main Discord user ID so you can trigger `!watch` from your main account instead of the userbot account
 
 3. **Run the example bot:**
    ```bash
